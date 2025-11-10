@@ -1,0 +1,17 @@
+Nama  : SHILVIANA FEBIOLA
+Nim   : 4212311060
+Kelas : Meka B Malam
+Mata Kuliah : MACHINE VISION MK521
+
+• program untuk klasifikasi karakter tulisan tangan pada dataset EMNIST (Extended MNIST) menggunakan HOG Feature Extraction dengan klasifier Support Vector Machine (SVM).
+
+• Dataset yang Anda gunakan emnist-letters-train (jumlah classes : 26)
+
+•Lakukan	evaluasi	performa	menggunakan	Leave-One-Out-Cross-Validation	(LOOCV)	dengan	menampilkan	confussion	matrix,	accuracy,	precision	dan	F1-score.	
+Ref:	https://machinelearningmastery.com/loocv-for-evaluating-machine-learningalgorithms/		
+
+• Anda	dapat	melakukan	tuning	parameter	HOG	dan	SVM	untuk	memperoleh	performa	terbaik.	
+
+• Source	code	program	di-upload	di	Github	profile	masing-masing	(public	repository),	link	repository	di-upload	di	e-learning!	
+
+Youtube Link : https://youtu.be/Qz2XmxBVmIA
